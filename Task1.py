@@ -29,5 +29,5 @@ def total_salary(path):
     
 
 if __name__ == "__main__":
-    total, average = total_salary(r"C:\Users\Igor\Desktop\Cybersecurity\Projects\vs-basics\Module6\salary_file.txt")
+    total, average = total_salary(r"C:\Users\Igor\Desktop\Cybersecurity\Projects\goit-pycore-hw-04\salary_file.txt")
     print(f"Загальна сума заробітної плати: {total}, Середня заробітна плата: {average}")
